@@ -249,7 +249,7 @@
   padding: 6px 14px;
   border: 1px solid var(--gg-border);
   border-radius: 999px;
-  background: var(--dsw-alias-bg-overlay, rgba(10, 26, 52, 0.72));
+  background: var(--gg-surface-strong, rgba(10, 26, 52, 0.72));
   color: var(--gg-text-secondary);
   font-size: var(--gg-font-ui);
   z-index: 2;
@@ -880,7 +880,7 @@
   z-index: 6;
   display: flex;
   justify-content: flex-end;
-  background: var(--dsw-alias-bg-overlay, rgba(2, 6, 16, 0.5));
+  background: var(--dsw-alias-bg-mask-1, rgba(2, 6, 16, 0.5));
   animation: ggFadeIn 160ms ease-out both;
 }
 
@@ -970,7 +970,7 @@
   display: grid;
   place-items: center;
   padding: 24px;
-  background: var(--dsw-alias-bg-overlay, rgba(2, 6, 16, 0.5));
+  background: var(--dsw-alias-bg-mask-1, rgba(2, 6, 16, 0.5));
   animation: ggFadeIn 160ms ease-out both;
 }
 
@@ -1013,7 +1013,7 @@
   z-index: 7;
   display: flex;
   justify-content: flex-end;
-  background: var(--dsw-alias-bg-overlay, rgba(2, 6, 16, 0.45));
+  background: var(--dsw-alias-bg-mask-1, rgba(2, 6, 16, 0.45));
   animation: ggFadeIn 160ms ease-out both;
 }
 

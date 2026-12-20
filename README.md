@@ -1,6 +1,6 @@
 # dsh-galgame · GalGame 模式界面插件
 
-> 版本 1.2.1 · 适配 **DSH 0.2.0-rc.2 / 0.2.1-rc.3**（Web 客户端 slot / session 契约）
+> 版本 1.2.1 · 适配 **DSH 0.2.0-rc.2 ～ 0.3.0-rc.4**（Web 客户端 slot / session 契约）
 
 ## 简介
 
@@ -10,6 +10,13 @@
 
 v1.2.1 修复多会话界面中的输入区接管与释放，并避免安装插件时自动补装宿主依赖。
 DSH 0.2.1-rc.3 已完成隔离 Web 运行验证；具体变更、升级方式与验证边界见 [v1.2.1 发布说明](docs/releases/1.2.1.md)。
+
+### DSH 0.3.0 兼容（未发版）
+
+- 宿主范围放宽到 `>=0.2.0-rc.2 <0.4.0-0`（`engines.dsh` 与全部 `dsh-*` peer 同步），0.2.x 与 0.3.0-rc.4 都能通过安装门禁；0.4.0 线仍拒绝。
+- `dsh.client.inject` 与 optional peer 补上 `@deepseek-ai/dsh-client-ui-session-status`，与 GalGame 读取 `useSessionStatus().pendingInteraction` 的数据面保持一致。
+- 遮罩/浮层背景不再引用 `--dsw-alias-bg-overlay`：两处遮罩与提问/审批浮层底色改用 `--dsw-alias-bg-mask-1`，顶部胶囊改用 `--gg-surface-strong`，对齐 0.3.0 主题变量。
+- 1.2.1 的按会话隔离输入区逻辑不变；已用 DSH 0.3.0-rc.4 的 `SlotCore` 跑 `test/compatibility.test.mjs` 5/5 通过（`DSH_SLOT_CORE_PATH` 指向 0.3.0-rc.4 的 `@deepseek-ai/dsh-client-ui-slots` 客户端包）。
 
 ### 自动表情差分（v1.2.0 新增）
 
